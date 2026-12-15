@@ -1,4 +1,4 @@
-<a href="https://harshalzodge.vercel.app/"><img width="100%" src="./header.svg" alt="Harshal Zodge • AI and web development"></a>
+<a href="https://harshalzodge.vercel.app/"><img width="100%" src="./hero.gif" alt="Harshal Zodge • AI and web development"></a>
 
 <img width="100%" src="./about.svg" alt="Project timeline">
 
