@@ -1,3 +1,5 @@
+<img src="./Harshal.gif" width="100%" alt="Harshal Zodge • Machine learning and full-stack development">
+
 ## Hey, I'm Harshal
 
 I'm a Computer Engineering student in Ahilyanagar, India. I build machine learning models and the web apps around them. I’m especially interested in how people can check what a model sees and understand why it made a prediction.
