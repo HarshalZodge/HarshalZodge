@@ -1,23 +1,16 @@
-<img src="./Harshal.gif" width="100%" alt="Harshal Zodge • Machine learning and full-stack development">
+<a href="https://harshalzodge.vercel.app/"><img width="100%" src="./header.svg" alt="Harshal Zodge • AI and web development"></a>
 
-## Hey, I'm Harshal
+<img width="100%" src="./about.svg" alt="Project timeline">
 
-I'm a Computer Engineering student in Ahilyanagar, India. I build machine learning models and the web apps around them. I’m especially interested in how people can check what a model sees and understand why it made a prediction.
+<img width="100%" src="./stack.svg" alt="Development tools">
 
-[Portfolio](https://harshalzodge.vercel.app/) · [Repositories](https://github.com/HarshalZodge?tab=repositories)
+<img width="100%" src="./activity.svg" alt="Activity in five selected projects through 15 Dec 2026">
 
-### Selected projects
+<img width="100%" src="./projects.svg" alt="Selected projects">
 
-| Project | What I'm building | Tools |
-| :--- | :--- | :--- |
-| **CurrencyVision AI** | A currency classifier with heatmaps that show which parts of a banknote influenced the prediction. | TensorFlow, Grad-CAM |
-| **CivicResolve** | A system that spots duplicate civic complaints and flags overdue cases for escalation. | Python, AI agents |
-| **Bhagyalaxmi Lawns** | A wedding venue portal for managing bookings, vendors and outstanding payments. | Next.js, Supabase |
+<a href="https://github.com/HarshalZodge/CurrencyVision-AI-"><img width="49%" src="./card0.svg" alt="CurrencyVision AI"/></a> <a href="https://github.com/HarshalZodge/bhagyalaxmi-erp"><img width="49%" src="./card1.svg" alt="Bhagyalaxmi ERP"/></a>
 
-### Tools I use
+<a href="https://github.com/HarshalZodge/civic_Resolve"><img width="49%" src="./card2.svg" alt="CivicResolve"/></a> <a href="https://github.com/HarshalZodge/deadline-defender"><img width="49%" src="./card3.svg" alt="Deadline Defender"/></a>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,fastapi,java,js,react,nextjs,supabase,mongodb,git&amp;perline=5" width="270" alt="Python, TensorFlow, FastAPI, Java, JavaScript, React, Next.js, Supabase, MongoDB and Git">
 
-### GitHub activity
-
-<img width="100%" alt="HarshalZodge contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=HarshalZodge&amp;bg_color=09080d&amp;color=ff7276&amp;line=ff3045&amp;point=ffc2bd&amp;area=true&amp;hide_border=true&amp;hide_title=true">
+[Portfolio](https://harshalzodge.vercel.app/) · [All repositories](https://github.com/HarshalZodge?tab=repositories)
